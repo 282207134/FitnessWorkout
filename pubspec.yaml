@@ -1,0 +1,31 @@
+name: fitness_workout
+description: Local Flutter implementation of the Fitness App UI kit.
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+  fonts:
+    - family: Lato
+      fonts:
+        - asset: assets/fonts/Lato-Regular.ttf
+    - family: SourceSerif
+      fonts:
+        - asset: assets/fonts/SourceSerif4-Semibold.ttf
+          weight: 600
